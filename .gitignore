@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# CUDA / C++ build artifacts
+*.o
+*.so
+*.pyd
+*.dll
+*.exe
+*.out
+*.exp
+*.lib
+*.obj
+*.pdb
+*.ptx
+*.cubin
+*.fatbin
+
+# Profiling & Logs
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.qdrep
+wandb/
+runs/
+logs/
+*.log
+
+# Model checkpoints & large data
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+data/raw/
+
+# Notebooks & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+_scratch/
